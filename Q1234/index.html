@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dominos layout</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background: #eee;
+            font-family: Arial,  sans-serif;
+        }
+        .container{
+            width: 90%;
+            margin: auto;
+            padding: 20px;
+        }
+        .grid-box{
+            display: grid;
+            gap:20px;
+            grid-template-columns: repeat(3,1fr);
+        
+        }
+        .card{
+            background: #ff532d;
+            padding: 20px;
+            text-align: center;
+            color: white;
+            border-radius: 10px;
+
+        }
+        .card img{
+            width: 120ox;
+            height: 120px;
+            border-radius: 50%;
+            display: block;
+            margin: auto;
+        }
+        .btn{
+            margin-top: 10px;
+            background: #eee;
+            padding: 6px 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            color:#ff532d;
+        }
+    </style>
+</head>
+<body>
+    <div id="navbar">
+        <h2>Domino's Pizza</h2>
+        <div id="links">
+            
+            <a href="#">GET MENU</a>
+            <a href="#">DOENLOAD APP</a>
+            <a href="#">CONTACT</a>
+
+        </div>
+    </div>
+    <div id="btnbox">
+        <button>Download App</button>
+
+    </div>
+    <div class="container">
+        <div class="grid-box">
+            <div class="card">
+                <img src="https://masai-course.s3.ap-south-1.amazonaws.com/editor/uploads/2022-12-22/Screenshot%202022-12-22%20at%208.37.04%20AM_353938.png">
+                <h3> VEG PIZZA</h3>
+            <P>Delious fresh veg pizza</P>
+            <button class="btn">VIEW ALL</button>
+            </div>
+            <div  class ="card">
+                <img src="https://t3.ftcdn.net/jpg/00/27/57/96/360_F_27579652_tM7V4fZBBw8RLmZo0Bi8WhtO2EosTRFD.jpg">
+                <h3>CHEESE PIZZA</h3>
+                <p>hot & cheesy goodness</p>
+               <button class="btn">VIEW ALL</button>
+               <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1jXHLZYeyVFUZGpjb1hb8Z6E4EMADrgtP_w&s">
+                <h3>NON VEG PIZZA</h3>
+                <h3>OUR MENU</h3>
+                <p>choose your favorite pizza</p>
+                <button class="btn">VIEW ALL</button>
+               </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

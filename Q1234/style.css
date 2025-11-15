@@ -1,0 +1,32 @@
+
+body{
+    font-family: Arial,  sans-serif;
+}
+    
+    
+    #navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1 px solid black;
+    padding: 10px;
+
+}
+#links a{
+    margin-left: 20px;
+    border: 1px solid red;
+    padding: 5px 10px;
+    text-decoration: none;
+    color: black;
+}
+#btnbox{
+    margin-top: 30px;
+
+}
+#btnbox button{
+    background: red;
+    color: white;
+    border: none;
+    padding:12px 25px;
+    font-size: 18px;
+}
